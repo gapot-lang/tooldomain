@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+env.bak/
+venv/
+venv.bak/
+*.sqlite3
+*.db
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.pot
+*.py[cod]
+*$py.class
+
+# Streamlit secret file
+.streamlit/secrets.toml
